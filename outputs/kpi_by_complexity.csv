@@ -1,0 +1,4 @@
+segment_value,n_cases,median_cycle_time,p25_cycle_time,p75_cycle_time,mean_cycle_time,sla_breach_rate,n_breaches,mean_concurrent,mean_queue_days,mean_review_days,mean_committee_days,mean_publish_days,segment_col
+High,480,51.9,38.77,71.1,58.24,0.49,233,11.17,8.3,24.67,16.94,8.34,complexity
+Low,601,25.4,18.71,34.29,28.58,0.45,271,11.23,3.66,12.29,8.49,4.15,complexity
+Medium,919,35.63,26.16,49.0,39.29,0.5,462,11.72,5.37,16.71,11.71,5.51,complexity

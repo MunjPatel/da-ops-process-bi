@@ -1,0 +1,4 @@
+segment_value,n_cases,median_cycle_time,p25_cycle_time,p75_cycle_time,mean_cycle_time,sla_breach_rate,n_breaches,mean_concurrent,mean_queue_days,mean_review_days,mean_committee_days,mean_publish_days,segment_col
+APAC,369,35.63,25.01,48.98,41.38,0.49,181,11.52,5.46,16.83,12.74,6.34,region
+Americas,933,35.78,24.42,50.29,40.2,0.47,443,11.14,5.61,17.19,11.79,5.61,region
+EMEA,698,34.29,24.79,50.65,40.79,0.49,342,11.81,5.54,17.67,11.88,5.7,region

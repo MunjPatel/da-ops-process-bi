@@ -1,0 +1,16 @@
+feature,coef,std_err,t_stat,p_value,significant
+intercept,0.2992,0.0484,6.175,0.0,True
+asset_class_Financial Institution,-0.0066,0.0277,-0.237,0.8126,False
+asset_class_Municipal,-0.0083,0.0332,-0.251,0.8016,False
+asset_class_Sovereign,-0.0358,0.0311,-1.153,0.2489,False
+asset_class_Structured Finance,-0.0042,0.0247,-0.169,0.8661,False
+complexity_Low,-0.0398,0.0258,-1.543,0.1227,False
+complexity_Medium,0.0115,0.0237,0.483,0.6288,False
+region_Americas,-0.0077,0.0259,-0.298,0.7658,False
+region_EMEA,-0.0098,0.0271,-0.363,0.7164,False
+rating_action_Downgrade,0.4707,0.0278,16.96,0.0,True
+rating_action_New Rating,0.405,0.026,15.566,0.0,True
+rating_action_Upgrade,0.2387,0.029,8.226,0.0,True
+rating_action_Watch,-0.0803,0.0318,-2.529,0.0114,True
+workload_quartile_Q2,0.019,0.0499,0.38,0.7036,False
+workload_z,0.1544,0.0228,6.77,0.0,True

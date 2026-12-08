@@ -1,0 +1,19 @@
+driver,group,breach_rate,n_cases,vs_baseline_ppt
+asset_class,Corporate,0.5007,703,1.77
+asset_class,Financial Institution,0.4611,347,-2.19
+asset_class,Municipal,0.4928,209,0.98
+asset_class,Sovereign,0.4458,249,-3.72
+asset_class,Structured Finance,0.4878,492,0.48
+complexity,High,0.4854,480,0.24
+complexity,Low,0.4509,601,-3.21
+complexity,Medium,0.5027,919,1.97
+region,APAC,0.4905,369,0.75
+region,Americas,0.4748,933,-0.82
+region,EMEA,0.49,698,0.7
+rating_action,Affirm,0.277,704,-20.6
+rating_action,Downgrade,0.7755,343,29.25
+rating_action,New Rating,0.6978,417,21.48
+rating_action,Upgrade,0.5349,301,5.19
+rating_action,Watch,0.2255,235,-25.75
+workload_quartile,Q1 (low),0.2352,591,-24.78
+workload_quartile,Q2,0.5869,1409,10.39

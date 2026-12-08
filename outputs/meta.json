@@ -1,0 +1,15 @@
+{
+  "project": "04_da_ops_process_bi",
+  "total_cases": 2000,
+  "median_cycle_time_days": 35.28,
+  "mean_cycle_time_days": 40.62,
+  "p25_cycle_time_days": 24.59,
+  "p75_cycle_time_days": 50.21,
+  "sla_breach_rate": 0.483,
+  "n_breaches": 966,
+  "mean_concurrent_cases": 11.44,
+  "top_breach_asset_class": "Corporate",
+  "top_breach_asset_rate": 0.5,
+  "lpm_r_squared": 0.2987,
+  "stage_review_pct": 42.6
+}
